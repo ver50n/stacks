@@ -1,3 +1,3 @@
 FROM nginx:latest
 
-ENV TZ Asia/Tokyo
+ENV TZ Asia/Jakarta
